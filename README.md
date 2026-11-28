@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Shubham+%F0%9F%91%8B;Curious+Mind.+Limitless+Exploration.;Exploring+AI%2C+Technology+%26+Innovation.;Learning.+Experimenting.+Building." alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Shubham+%F0%9F%91%8B;Computer+Science+Student;Technology+Explorer;Learning.+Experimenting.+Building." alt="Typing SVG" />
 
 ### Curious Mind. Limitless Exploration.
 
@@ -21,110 +21,119 @@ $ whoami
 
 Name       : Shubham Funde
 Role       : Computer Science Student
-Identity   : Technology Explorer
-Interests  : AI, Programming & Emerging Tech
+Interests  : Software Development & AI
 Mindset    : Curious & Experimental
-Philosophy : Never Stop Exploring
-Status     : Always Learning Something New
+Goal       : Build. Learn. Improve.
+Status     : Exploring New Technologies
 ```
 
-Hey! I'm Shubham, a Computer Science student with a curiosity for technology and innovation.
+Hey! I'm Shubham, a Computer Science student interested in software development, artificial intelligence and emerging technologies.
 
-I enjoy exploring different areas of technology, experimenting with new tools, understanding how things work and turning interesting ideas into practical projects.
+I enjoy learning how things work, experimenting with different technologies and turning ideas into practical projects.
 
-I'm not limiting myself to a single technology or career path. I believe the best way to understand technology is to explore it, experiment with it and build with it.
+I'm still building my foundations, exploring new concepts and improving my problem-solving skills one step at a time.
 
----
-
-## `02. AREAS_OF_EXPLORATION`
-
-| Field | What I'm interested in |
-|---|---|
-| 🤖 Artificial Intelligence | AI tools, machine learning and intelligent applications |
-| 💻 Software Development | Programming, applications and problem-solving |
-| 🌐 Web Development | Websites, frontend and backend technologies |
-| 🔐 Cybersecurity | Computer security and ethical hacking |
-| ☁️ Cloud & DevOps | Cloud platforms, deployment and automation |
-| 📊 Data Science | Data analysis and discovering insights |
-| 🔌 IoT & Electronics | Smart devices and connected systems |
-| 🚀 Emerging Technologies | New innovations and experimental ideas |
-
-*These are areas I'm interested in exploring, not claims of professional expertise.*
+I believe in learning by doing, making mistakes and improving through experience.
 
 ---
 
-## `03. MY_TECH_STACK`
+## `02. TECHNOLOGIES_I_USE`
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp" />
 </p>
+
+| Technology | Current Level |
+|---|---|
+| Java | Basic |
+| Python | Beginner |
+| C++ | Academic practice |
+
+### Web & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,mysql" />
+</p>
+
+| Technology | Current Level |
+|---|---|
+| HTML | Basics |
+| CSS | Basics |
+| MySQL | Basic SQL and database operations |
 
 ### Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse" />
 </p>
-
-### AI & Technology Exploration
-
-- Exploring AI-powered tools and workflows.
-- Experimenting with AI-assisted development.
-- Learning about emerging technologies.
-- Discovering new development tools and platforms.
 
 ---
 
-## `04. CURRENT_MISSIONS`
+## `03. CURRENTLY_LEARNING`
 
 ```text
-[ACTIVE EXPLORATION]
+[ACTIVE]
 
-[+] Strengthening programming fundamentals
-[+] Exploring Artificial Intelligence
+[+] Strengthening Java fundamentals
+[+] Learning Python programming
 [+] Practicing Data Structures & Algorithms
-[+] Experimenting with new technologies
-[+] Improving problem-solving skills
-[+] Building practical projects
+[+] Improving SQL and DBMS concepts
+[+] Exploring Web Development
+[+] Understanding Git and GitHub workflows
 
 [NEXT OBJECTIVE]
 
-Explore more. Learn more. Build something meaningful.
+Build practical projects and improve problem-solving.
 ```
 
 ---
 
-## `05. PROJECTS_AND_EXPERIMENTS`
+## `04. PROJECTS_AND_EXPERIMENTS`
 
-A collection of my learning projects, programming experiments and practical implementations.
+A collection of my academic work, programming practice and personal experiments.
 
-| Project | Repository |
+| Repository | Description |
 |---|---|
-| Data Structures & Algorithms | [Explore](https://github.com/FundeShubham/Data-Structures-and-Algorithms-Lab) |
-| C++ Programming | [Explore](https://github.com/FundeShubham/CPP) |
-| Python Programming | [Explore](https://github.com/FundeShubham/Python) |
-| Java Programming | [Explore](https://github.com/FundeShubham/Java-Lab) |
+| [Data Structures & Algorithms](https://github.com/FundeShubham/Data-Structures-and-Algorithms-Lab) | Data structures and algorithm implementations |
+| [C++ Programming](https://github.com/FundeShubham/CPP) | C++ academic practicals and OOP concepts |
+| [Java Programming](https://github.com/FundeShubham/Java-Lab) | Java programming and lab practicals |
+| [Python Programming](https://github.com/FundeShubham/Python) | Python exercises and small projects |
 
-More experiments and projects coming as I explore new technologies.
+More projects will be added as I learn and experiment with new technologies.
 
 ---
 
-## `06. MY_PHILOSOPHY`
+## `05. AREAS_OF_INTEREST`
+
+- Artificial Intelligence
+- Software Engineering
+- Web Development
+- Data Structures & Algorithms
+- Cybersecurity
+- Cloud Computing
+- Emerging Technologies
+
+*These are areas I want to explore and learn more about.*
+
+---
+
+## `06. MY_MINDSET`
 
 > Technology never stands still, and neither should curiosity.
->
-> Explore beyond your comfort zone. Experiment beyond your knowledge. Build beyond your imagination.
+
+I don't believe in limiting learning to a single technology. I want to understand different areas of computer science, experiment with ideas and build things that solve actual problems.
 
 ---
 
-## `07. CONNECT_WITH_ME`
+## `07. CONNECT`
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-8B5CF6?style=for-the-badge&logo=github)](https://github.com/FundeShubham)
 
-### `KEEP EXPLORING. KEEP BUILDING.`
+### `EXPLORE. EXPERIMENT. BUILD.`
 
 **Thanks for visiting my digital space!**
 
